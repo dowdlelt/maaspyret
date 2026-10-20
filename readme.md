@@ -28,7 +28,7 @@ Two stimuli are provided currently, but more will be added in the future.
 
 <img src="./carriers/kendrick_mix/001.png" alt="Noise and Stuff" width="100">
 
-First, stimuli developed by Dr. Kendrick Kay that consist of noise background with objects, sfaces etc. 
+First, stimuli developed by Dr. Kendrick Kay that consist of noise background with objects, faces, etc. 
 They were taken from [here](https://kendrickkay.net/analyzePRF/) and modified for size and png format. 
 For large collections of carriers, they will be selected randomly and displayed.
 
